@@ -208,8 +208,4 @@ This is a local helper tool. Use responsibly and ethically.
 
 Third-party data:
 - tldr-pages content is licensed under the [CC BY 4.0 License](https://github.com/tldr-pages/tldr/blob/main/LICENSE.md).
-#   r u b i x w h a t i s t h a t 
- 
- 
-
-# rubixwhatisthat
+#
